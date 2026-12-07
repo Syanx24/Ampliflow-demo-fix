@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New campaign — Ampliflow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="new-campaign.css" />
+</head>
+<body>
+  <!-- Top Sticky Header -->
+  <header class="nc-topbar">
+    <span class="nc-topbar-title">New campaign</span>
+    <a href="index.html" class="nc-close-btn" aria-label="Close and return to Dashboard" title="Back to Dashboard">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </a>
+  </header>
+
+  <main class="nc-main">
+    <div class="nc-container">
+      <!-- Hero Heading -->
+      <div class="nc-hero">
+        <h1 class="nc-title">How do you want to start?</h1>
+        <p class="nc-subtitle">Describe it and get a full draft, or set it up yourself.</p>
+      </div>
+
+      <!-- Card 1: Your first campaign -->
+      <section class="nc-card">
+        <div class="nc-card-top">
+          <div class="nc-card-label">
+            <span class="nc-spark-badge" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+              </svg>
+            </span>
+            <span>Your first campaign</span>
+          </div>
+
+          <div class="nc-stepper" aria-label="Campaign creation steps">
+            <span class="nc-step is-active">
+              <span class="nc-step-num">1</span>
+              <span>Describe</span>
+            </span>
+            <span class="nc-step-line"></span>
+            <span class="nc-step">
+              <span class="nc-step-num">2</span>
+              <span>Review</span>
+            </span>
+            <span class="nc-step-line"></span>
+            <span class="nc-step">
+              <span class="nc-step-num">3</span>
+              <span>Launch</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="nc-quote-box">
+          <p class="nc-quote-text" id="examplePromptText">
+            I want to grow my network. Reach founders and CEOs in my field and start a conversation.
+          </p>
+          <div class="nc-quote-footer">
+            <span class="nc-initials-badge">SB</span>
+            <span>Written from your profile</span>
+          </div>
+        </div>
+
+        <div class="nc-card-actions">
+          <div class="nc-actions-left">
+            <button class="nc-btn-dark" id="tryThisExampleBtn" type="button">
+              <span>Try this example</span>
+              <span>&rarr;</span>
+            </button>
+            <button class="nc-btn-text" id="writeMyOwnBtn" type="button">Write my own</button>
+          </div>
+          <span class="nc-helper-note">You review everything before it sends.</span>
+        </div>
+      </section>
+
+      <!-- Card 2: Describe your campaign -->
+      <section class="nc-card nc-card-describe">
+        <div class="nc-card-label">
+          <span class="nc-spark-badge" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+            </svg>
+          </span>
+          <span>Describe your campaign</span>
+        </div>
+
+        <textarea
+          class="nc-textarea"
+          id="campaignPromptInput"
+          rows="2"
+          placeholder="Who do you want to reach, and what do you offer?"
+          aria-label="Describe your campaign"
+        ></textarea>
+
+        <div class="nc-describe-footer">
+          <div class="nc-website-input">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <input type="text" placeholder="Your website, so we know what you sell" aria-label="Your website" />
+          </div>
+
+          <div class="nc-describe-right">
+            <button class="nc-btn-text-muted" id="tryAnExampleBtn" type="button">Try an example</button>
+            <button class="nc-btn-draft" id="draftCampaignBtn" type="button">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+              </svg>
+              <span>Draft campaign</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="nc-divider">
+        <span>or set it up yourself</span>
+      </div>
+
+      <!-- Bottom 2-Column Options -->
+      <section class="nc-options-grid">
+        <!-- Start from blank -->
+        <a href="#" class="nc-option-card">
+          <div class="nc-option-preview nc-preview-blank">
+            <div class="nc-flow-vertical">
+              <span class="nc-node-black">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+                <span>Lead joins</span>
+              </span>
+              <span class="nc-flow-dash"></span>
+              <span class="nc-node-dashed">+ Add a step</span>
+            </div>
+          </div>
+
+          <div class="nc-option-body">
+            <div class="nc-option-title-row">
+              <h2 class="nc-option-title">Start from blank</h2>
+              <span class="nc-arrow">&rarr;</span>
+            </div>
+            <p class="nc-option-desc">
+              Choose who to reach, then design every step yourself in the visual builder.
+            </p>
+            <div class="nc-option-meta">
+              <span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <line x1="4" y1="21" x2="4" y2="14" />
+                  <line x1="4" y1="10" x2="4" y2="3" />
+                  <line x1="12" y1="21" x2="12" y2="12" />
+                  <line x1="12" y1="8" x2="12" y2="3" />
+                  <line x1="20" y1="21" x2="20" y2="16" />
+                  <line x1="20" y1="12" x2="20" y2="3" />
+                </svg>
+                Full control
+              </span>
+              <span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
+                Any steps, any order
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Use a proven sequence -->
+        <a href="#" class="nc-option-card nc-option-recommended">
+          <div class="nc-option-preview nc-preview-sequence">
+            <div class="nc-flow-horizontal">
+              <span class="nc-seq-node">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="1.9">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <span>Visit profile</span>
+              </span>
+              <span class="nc-seq-line"></span>
+              <span class="nc-seq-node">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2F3BF5" stroke-width="1.9">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="8.5" cy="7" r="4" />
+                  <line x1="20" y1="8" x2="20" y2="14" />
+                  <line x1="23" y1="11" x2="17" y2="11" />
+                </svg>
+                <span>Connect</span>
+              </span>
+              <span class="nc-seq-line"></span>
+              <span class="nc-seq-node">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.9">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+                <span>Message</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="nc-option-body">
+            <div class="nc-option-title-row">
+              <div class="nc-option-title-group">
+                <h2 class="nc-option-title">Use a proven sequence</h2>
+                <span class="nc-recommended-pill">Recommended</span>
+              </div>
+              <span class="nc-arrow">&rarr;</span>
+            </div>
+            <p class="nc-option-desc">
+              Pick a ready-made sequence, add your leads and fill in a few short lines. Safe timing is built in.
+            </p>
+            <div class="nc-option-meta">
+              <span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                About 2 minutes
+              </span>
+              <span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+                Fastest to launch
+              </span>
+            </div>
+          </div>
+        </a>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const promptInput = document.getElementById("campaignPromptInput");
+      const draftBtn = document.getElementById("draftCampaignBtn");
+      const exampleText = document.getElementById("examplePromptText").textContent.trim();
+
+      function syncDraftButton() {
+        if (!promptInput || !draftBtn) return;
+        draftBtn.classList.toggle("is-ready", promptInput.value.trim().length > 0);
+      }
+
+      document.getElementById("tryThisExampleBtn")?.addEventListener("click", () => {
+        if (!promptInput) return;
+        promptInput.value = exampleText;
+        promptInput.focus();
+        syncDraftButton();
+      });
+
+      document.getElementById("tryAnExampleBtn")?.addEventListener("click", () => {
+        if (!promptInput) return;
+        promptInput.value = exampleText;
+        promptInput.focus();
+        syncDraftButton();
+      });
+
+      document.getElementById("writeMyOwnBtn")?.addEventListener("click", () => {
+        if (!promptInput) return;
+        promptInput.value = "";
+        promptInput.focus();
+        syncDraftButton();
+      });
+
+      promptInput?.addEventListener("input", syncDraftButton);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ampliflow — Demo Changes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- Unified Collapsible Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-scroll">
+        <!-- Top Header -->
+        <div class="sidebar-header">
+          <a href="#" class="brand-lockup" aria-label="Ampliflow Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2.5" y="6" width="3.2" height="12" rx="1.6" fill="#2F3BF5" />
+                <rect x="7.7" y="3" width="3.2" height="18" rx="1.6" fill="#4338CA" />
+                <rect x="12.9" y="7.5" width="3.2" height="9" rx="1.6" fill="#2F3BF5" />
+                <rect x="18.1" y="4.5" width="3.2" height="15" rx="1.6" fill="#4338CA" />
+              </svg>
+            </span>
+            <span class="brand-name sidebar-label">Ampliflow</span>
+          </a>
+
+          <button class="sidebar-collapse-btn" id="sidebarCollapseBtn" type="button" title="Collapse sidebar"
+            aria-label="Toggle sidebar" aria-expanded="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <line x1="9" y1="3" x2="9" y2="21" />
+              <path d="M15 9l-3 3 3 3" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- LinkedIn Status Pill -->
+        <div class="linkedin-pill-card" id="sidebarLinkedinCard">
+          <div class="linkedin-pill-left">
+            <span class="li-badge" aria-hidden="true">in</span>
+            <span class="linkedin-pill-name sidebar-label">LinkedIn</span>
+          </div>
+          <button class="btn-primary-xs sidebar-label" id="sidebarConnectBtn" type="button">
+            Connect
+          </button>
+        </div>
+
+        <!-- Navigation Group 1 -->
+        <nav class="nav-group" aria-label="Main">
+          <a href="#dashboard" class="nav-item active" data-view="dashboard" aria-current="page" title="Dashboard">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+            <span class="sidebar-label">Dashboard</span>
+          </a>
+          <a href="#campaigns" class="nav-item" data-view="campaigns" title="Campaigns">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 2L11 13" />
+              <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+            </svg>
+            <span class="sidebar-label">Campaigns</span>
+          </a>
+          <a href="#leads" class="nav-item" data-view="leads" title="Leads">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span class="sidebar-label">Leads</span>
+          </a>
+          <a href="#inbox" class="nav-item" data-view="inbox" title="Inbox">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
+              <path
+                d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+            </svg>
+            <span class="sidebar-label">Inbox</span>
+          </a>
+          <a href="#templates" class="nav-item" data-view="templates" title="Templates">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M9 21V9" />
+            </svg>
+            <span class="sidebar-label">Templates</span>
+          </a>
+        </nav>
+
+        <div class="nav-divider"></div>
+
+        <!-- Navigation Group 2 -->
+        <nav class="nav-group" aria-label="Workspace">
+          <a href="#settings" class="nav-item" data-view="settings" title="Settings">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
+            <span class="sidebar-label">Settings</span>
+          </a>
+          <a href="#" class="nav-item" title="Feedback">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="10" y1="10" x2="14" y2="10" />
+            </svg>
+            <span class="sidebar-label">Feedback</span>
+          </a>
+          <a href="#" class="nav-item" title="Support">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <circle cx="12" cy="12" r="4" />
+              <line x1="4.93" y1="4.93" x2="9.17" y2="9.17" />
+              <line x1="14.83" y1="14.83" x2="19.07" y2="19.07" />
+              <line x1="14.83" y1="9.17" x2="19.07" y2="4.93" />
+              <line x1="4.93" y1="19.07" x2="9.17" y2="14.83" />
+            </svg>
+            <span class="sidebar-label">Support</span>
+          </a>
+          <a href="#" class="nav-item" title="Book a demo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+              <path d="M9 16l2 2 4-4" />
+            </svg>
+            <span class="sidebar-label">Book a demo</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Account & Limits Widget + Sticky Footer -->
+      <div class="sidebar-bottom">
+        <div class="status-card sidebar-label-block" id="sidebarStatusCard">
+          <div class="status-row">
+            <span class="status-dot" id="sidebarStatusDot"></span>
+            <span class="status-text" id="sidebarStatusText">Not connected</span>
+          </div>
+
+          <div class="status-divider"></div>
+
+          <div class="quota-block">
+            <div class="quota-row">
+              <span class="quota-label">Actions today</span>
+              <span class="quota-value">
+                <strong>0</strong>
+                <span class="quota-max">/
+                  <span class="tooltip-trigger" tabindex="0" data-tooltip="Safe daily LinkedIn warm-up limit">119</span>
+                </span>
+              </span>
+            </div>
+            <div class="quota-bar" aria-label="Actions today: 0 of 119">
+              <div class="quota-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="quota-block">
+            <div class="quota-row">
+              <span class="quota-label">Active campaigns</span>
+              <span class="quota-value"><strong>0</strong> <span class="quota-max">/ 1</span></span>
+            </div>
+            <div class="quota-bar" aria-label="Active campaigns: 0 of 1">
+              <div class="quota-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="status-divider"></div>
+
+          <a href="#" class="trial-row">
+            <span class="trial-label">Trial</span>
+            <span class="trial-right">
+              <span class="trial-pill">6 days left</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Sticky Sidebar Footer -->
+        <div class="sidebar-footer-bar">
+          <div class="footer-user">
+            <span class="user-avatar" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="28" height="28">
+                <circle cx="18" cy="18" r="18" fill="#1e293b" />
+                <ellipse cx="18" cy="23" rx="10" ry="11" fill="#ffffff" />
+                <circle cx="18" cy="14" r="7" fill="#0f172a" />
+                <ellipse cx="15.5" cy="14" rx="2.2" ry="2.6" fill="#ffffff" />
+                <ellipse cx="20.5" cy="14" rx="2.2" ry="2.6" fill="#ffffff" />
+                <circle cx="15.8" cy="14.2" r="1" fill="#0f172a" />
+                <circle cx="20.2" cy="14.2" r="1" fill="#0f172a" />
+                <polygon points="18,16 15.8,18.2 20.2,18.2" fill="#f59e0b" />
+              </svg>
+            </span>
+            <span class="footer-username sidebar-label">Sayan</span>
+          </div>
+
+          <div class="footer-actions sidebar-label-flex">
+            <button class="footer-icon-btn" type="button" title="Notifications" aria-label="Notifications">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+            </button>
+            <button class="footer-icon-btn" id="themeToggleBtn" type="button" title="Toggle dark mode"
+              aria-label="Toggle dark mode">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Viewport -->
+    <main class="main-viewport">
+      <!-- Sticky Top LinkedIn Banner (above every view) -->
+      <header class="top-linkedin-banner" id="topLinkedinBanner">
+        <div class="top-banner-left">
+          <span class="li-badge li-badge-md" aria-hidden="true">in</span>
+          <p class="top-banner-text">
+            <strong>Connect LinkedIn to start sending.</strong>
+            <span>Look around as long as you like. Nothing sends until you launch a campaign.</span>
+          </p>
+        </div>
+        <div class="top-banner-actions">
+          <button class="btn-dark" id="topBannerConnectBtn" type="button">Connect LinkedIn</button>
+          <button class="top-banner-close" id="closeTopBannerBtn" type="button" aria-label="Dismiss banner">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="dashboard-container">
+        <div class="page-view active" id="view-dashboard">
+          <!-- Page Header -->
+          <header class="page-header">
+            <div>
+              <h1 class="page-title">Good morning, Sayan.</h1>
+              <p class="page-subtitle">Let's get your first LinkedIn sequence ready to launch.</p>
+            </div>
+            <button class="btn-primary" id="newCampaignHeaderBtn" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              <span>New campaign</span>
+            </button>
+          </header>
+
+          <!-- Get set up (0 of 3) Onboarding Card -->
+          <section class="card setup-card" aria-labelledby="setupHeading">
+            <div class="setup-header">
+              <h2 class="card-title" id="setupHeading">Get set up</h2>
+              <span class="setup-counter" id="setupCounter">0 of 3</span>
+            </div>
+            <div class="setup-progress-track">
+              <div class="setup-progress-fill" id="setupProgressFill" style="width: 0%"></div>
+            </div>
+
+            <div class="setup-list">
+              <!-- Step 1 -->
+              <div class="setup-item is-active" id="setupStep1">
+                <div class="setup-item-left">
+                  <div class="setup-icon setup-icon-accent" id="step1Icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22v-5" />
+                      <path d="M9 8V2" />
+                      <path d="M15 8V2" />
+                      <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="setup-item-title">Connect your LinkedIn</div>
+                    <div class="setup-item-desc">Everything sends from your own account. Nothing runs until this is
+                      done.
+                    </div>
+                  </div>
+                </div>
+                <button class="btn-primary-sm" id="step1ActionBtn" type="button">Connect LinkedIn</button>
+              </div>
+
+              <!-- Step 2 (Muted until Step 1 completes) -->
+              <div class="setup-item is-locked" id="setupStep2">
+                <div class="setup-item-left">
+                  <div class="setup-icon setup-icon-neutral" id="step2Icon">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="setup-item-title">Create your first campaign</div>
+                    <div class="setup-item-desc">Pick who to reach by title, industry and location, then write your
+                      messages.</div>
+                  </div>
+                </div>
+                <button class="btn-muted" id="step2ActionBtn" type="button" disabled>Create campaign</button>
+              </div>
+
+              <!-- Step 3 (Muted) -->
+              <div class="setup-item is-locked" id="setupStep3">
+                <div class="setup-item-left">
+                  <div class="setup-icon setup-icon-neutral">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path
+                        d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                      <path
+                        d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                      <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="setup-item-title">Launch your first campaign</div>
+                    <div class="setup-item-desc">Finish your messages, then press Launch.</div>
+                  </div>
+                </div>
+                <span class="step-locked-label">Locked</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- AI Integration Spotlight Card -->
+          <section class="spotlight-card" aria-labelledby="claudeSpotlightTitle">
+            <div class="spotlight-main">
+              <div class="spotlight-left">
+                <div class="claude-icon-badge" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <g stroke="#D97757" stroke-width="2.1" stroke-linecap="round">
+                      <line x1="12" y1="3" x2="12" y2="21" />
+                      <line x1="3" y1="12" x2="21" y2="12" />
+                      <line x1="5.6" y1="5.6" x2="18.4" y2="18.4" />
+                      <line x1="18.4" y1="5.6" x2="5.6" y2="18.4" />
+                    </g>
+                  </svg>
+                </div>
+
+                <div class="spotlight-copy">
+                  <h2 class="spotlight-title" id="claudeSpotlightTitle">Use Ampliflow from Claude</h2>
+                  <p class="spotlight-subtitle">
+                    Check campaign stats, triage replies, and queue LinkedIn follow-ups directly from Claude, ChatGPT,
+                    or
+                    Codex.
+                  </p>
+
+                  <div class="prompt-chips" role="group" aria-label="Sample AI prompts">
+                    <button class="prompt-chip" type="button" data-prompt="replies">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+                      </svg>
+                      <span>Show replies needing attention</span>
+                    </button>
+                    <button class="prompt-chip" type="button" data-prompt="acceptance">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+                      </svg>
+                      <span>Summarize this week's acceptance rate</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="spotlight-right">
+                <div class="compat-tags">
+                  <span class="compat-tag">Claude MCP</span>
+                  <span class="compat-tag">ChatGPT</span>
+                  <span class="compat-tag">Codex</span>
+                </div>
+                <button class="btn-secondary-white" id="openMcpModalBtn" type="button">
+                  <span>Connect MCP &rarr;</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Prompt Preview Box (toggled by chips) -->
+            <div class="prompt-preview" id="promptPreview" hidden>
+              <div class="prompt-preview-header">
+                <span class="prompt-preview-badge">Claude MCP Preview</span>
+                <button class="prompt-preview-close" id="closePromptPreview" type="button"
+                  aria-label="Close preview">&times;</button>
+              </div>
+              <div class="prompt-preview-body" id="promptPreviewBody"></div>
+            </div>
+          </section>
+
+          <!-- Compact Engagement Funnel Preview Card -->
+          <section class="card funnel-preview-card" id="funnelPreviewCard" aria-labelledby="funnelHeading">
+            <div class="funnel-header">
+              <div>
+                <h2 class="card-title" id="funnelHeading">Engagement Funnel Preview</h2>
+                <p class="funnel-subtitle">
+                  Live conversion metrics, acceptance rates, and reply velocity appear here once Campaign #1 launches.
+                </p>
+              </div>
+              <div class="funnel-header-actions">
+                  <span class="funnel-status-pill" id="funnelStatusPill">Sample Preview</span>
+                  <button class="funnel-toggle-btn is-active" id="toggleFunnelSampleBtn" type="button"
+                    aria-pressed="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <span id="toggleFunnelBtnText">Hide sample data</span>
+                  </button>
+              </div>
+            </div>
+
+            <div class="funnel-stages-wrap">
+              <div class="funnel-stage">
+                <span class="funnel-stage-label">Profile visits</span>
+                <span class="funnel-stage-value" data-empty="—" data-sample="420">420</span>
+                <div class="funnel-bar-track" aria-hidden="true">
+                  <div class="funnel-bar-fill" data-width="100%" style="width: 100%"></div>
+                </div>
+                <span class="funnel-stage-note" data-empty="Warm-up signals" data-sample="Warm-up signals">Warm-up
+                  signals</span>
+              </div>
+
+              <span class="funnel-step-arrow" aria-hidden="true">&rarr;</span>
+
+              <div class="funnel-stage">
+                <span class="funnel-stage-label">Invitations sent</span>
+                <span class="funnel-stage-value" data-empty="—" data-sample="185">185</span>
+                <div class="funnel-bar-track" aria-hidden="true">
+                  <div class="funnel-bar-fill" data-width="72%" style="width: 72%"></div>
+                </div>
+                <span class="funnel-stage-note" data-empty="0 / 119 daily limit" data-sample="44% of visits">44% of
+                  visits</span>
+              </div>
+
+              <span class="funnel-step-arrow" aria-hidden="true">&rarr;</span>
+
+              <div class="funnel-stage">
+                <span class="funnel-stage-label">Accepted</span>
+                <span class="funnel-stage-value" data-empty="—" data-sample="71">71</span>
+                <div class="funnel-bar-track" aria-hidden="true">
+                  <div class="funnel-bar-fill" data-width="45%" style="width: 45%"></div>
+                </div>
+                <span class="funnel-stage-note" data-empty="Target: 35%+" data-sample="38.4% acceptance">38.4%
+                  acceptance</span>
+              </div>
+
+              <span class="funnel-step-arrow" aria-hidden="true">&rarr;</span>
+
+              <div class="funnel-stage">
+                <span class="funnel-stage-label">Replies</span>
+                <span class="funnel-stage-value" data-empty="—" data-sample="16">16</span>
+                <div class="funnel-bar-track" aria-hidden="true">
+                  <div class="funnel-bar-fill" data-width="22%" style="width: 22%"></div>
+                </div>
+                <span class="funnel-stage-note" data-empty="Synced to Inbox" data-sample="22.5% reply rate">22.5% reply
+                  rate</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Bottom 2-Column Section: Top performing campaigns & Recent activity -->
+          <section class="bottom-grid" aria-label="Campaigns and recent activity">
+            <div class="card bottom-card">
+              <div class="bottom-card-header">
+                <h2 class="card-title">Top performing campaigns</h2>
+                <a href="#" class="view-all-link">
+                  <span>View all</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </a>
+              </div>
+
+              <div class="empty-state">
+                <div class="skeleton-stack" aria-hidden="true">
+                  <div class="skeleton-layer skeleton-back">
+                    <div class="skeleton-icon-box muted">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M22 2L11 13" />
+                        <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line w-60"></span>
+                    </div>
+                  </div>
+                  <div class="skeleton-layer skeleton-front">
+                    <div class="skeleton-icon-box accent">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M22 2L11 13" />
+                        <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line dark w-85"></span>
+                      <span class="sk-line light w-50"></span>
+                    </div>
+                  </div>
+                  <div class="skeleton-layer skeleton-back">
+                    <div class="skeleton-icon-box muted">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M22 2L11 13" />
+                        <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line w-60"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="empty-title">No campaigns yet</div>
+                <p class="empty-desc">
+                  Once a campaign is running, your top performers are ranked here.
+                </p>
+                <button class="btn-primary empty-cta" id="emptyNewCampaignBtn" type="button">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19" />
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                  <span>New campaign</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="card bottom-card">
+              <div class="bottom-card-header">
+                <h2 class="card-title">Recent activity</h2>
+                <a href="#" class="view-all-link">
+                  <span>View all</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </a>
+              </div>
+
+              <div class="empty-state">
+                <div class="skeleton-stack" aria-hidden="true">
+                  <div class="skeleton-layer skeleton-back">
+                    <div class="skeleton-icon-box muted">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="9" />
+                        <polyline points="12 7 12 12 15 14" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line w-60"></span>
+                    </div>
+                  </div>
+                  <div class="skeleton-layer skeleton-front">
+                    <div class="skeleton-icon-box accent">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="9" />
+                        <polyline points="12 7 12 12 15 14" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line dark w-85"></span>
+                      <span class="sk-line light w-50"></span>
+                    </div>
+                  </div>
+                  <div class="skeleton-layer skeleton-back">
+                    <div class="skeleton-icon-box muted">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="9" />
+                        <polyline points="12 7 12 12 15 14" />
+                      </svg>
+                    </div>
+                    <div class="skeleton-lines">
+                      <span class="sk-line w-60"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="empty-title">No activity yet</div>
+                <p class="empty-desc">
+                  Launch a campaign and you'll see leads moving through here in real time.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Campaigns View -->
+        <div class="page-view" id="view-campaigns">
+          <header class="page-header">
+            <div>
+              <h1 class="page-title">Campaigns</h1>
+              <p class="page-subtitle">0 campaigns</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn-outline" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 9h18" />
+                  <path d="M9 21V9" />
+                </svg>
+                <span>Templates</span>
+              </button>
+              <button class="btn-primary js-open-new-campaign" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+                <span>New campaign</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- 3-Column KPI Strip -->
+          <section class="card kpi-strip-3" aria-label="Campaign metrics">
+            <div class="kpi-cell">
+              <div class="kpi-label">Active campaigns</div>
+              <div class="kpi-value">0</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-label">Total leads</div>
+              <div class="kpi-value">0</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-label">Total replies</div>
+              <div class="kpi-value">0</div>
+            </div>
+          </section>
+
+          <!-- Campaigns Empty State Card -->
+          <section class="card campaigns-empty-card">
+            <div class="empty-state campaigns-empty-state">
+              <div class="campaign-stack-illustration" aria-hidden="true">
+                <div class="c-stack-card c-stack-back-2">
+                  <div class="c-stack-top">
+                    <span class="c-stack-dot"></span>
+                    <span class="c-stack-bar w-50"></span>
+                    <span class="c-stack-pill"></span>
+                  </div>
+                </div>
+                <div class="c-stack-card c-stack-back-1">
+                  <div class="c-stack-top">
+                    <span class="c-stack-dot"></span>
+                    <span class="c-stack-bar w-65"></span>
+                    <span class="c-stack-pill"></span>
+                  </div>
+                </div>
+                <div class="c-stack-card c-stack-front">
+                  <div class="c-stack-top">
+                    <div class="c-stack-icon">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                          d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                        <path
+                          d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                        <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                        <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                      </svg>
+                    </div>
+                    <div class="c-stack-lines">
+                      <span class="c-stack-bar dark w-70"></span>
+                      <span class="c-stack-bar light w-45"></span>
+                    </div>
+                    <span class="c-stack-pill green"></span>
+                  </div>
+                  <div class="c-stack-progress">
+                    <span class="seg-green"></span>
+                    <span class="seg-blue"></span>
+                    <span class="seg-gray"></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="empty-title">No campaigns yet</div>
+              <p class="empty-desc">
+                A campaign is a target list plus the messages it sends. Build one and it runs from your LinkedIn on a
+                schedule.
+              </p>
+              <div class="empty-cta-group">
+                <button class="btn-outline" type="button">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <path d="M3 9h18" />
+                    <path d="M9 21V9" />
+                  </svg>
+                  <span>Browse templates</span>
+                </button>
+                <button class="btn-primary js-open-new-campaign" type="button">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19" />
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                  </svg>
+                  <span>New campaign</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Leads View -->
+        <div class="page-view" id="view-leads">
+          <header class="page-header">
+            <div>
+              <h1 class="page-title">Leads</h1>
+              <p class="page-subtitle">0 leads</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn-outline" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="17 8 12 3 7 8" />
+                  <line x1="12" y1="3" x2="12" y2="15" />
+                </svg>
+                <span>Export CSV</span>
+              </button>
+              <button class="btn-primary" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+                <span>Add leads</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="leads-toolbar">
+            <div class="leads-filters-left">
+              <div class="lead-status-tabs" role="tablist" aria-label="Lead status filter">
+                <button class="lead-tab active" type="button">
+                  <span>All</span>
+                  <span class="lead-tab-count">0</span>
+                </button>
+                <button class="lead-tab" type="button">
+                  <span class="lead-dot dot-pending"></span>
+                  <span>Pending</span>
+                  <span class="lead-tab-count">0</span>
+                </button>
+                <button class="lead-tab" type="button">
+                  <span class="lead-dot dot-connected"></span>
+                  <span>Connected</span>
+                  <span class="lead-tab-count">0</span>
+                </button>
+                <button class="lead-tab" type="button">
+                  <span class="lead-dot dot-replied"></span>
+                  <span>Replied</span>
+                  <span class="lead-tab-count">0</span>
+                </button>
+              </div>
+
+              <button class="filter-dropdown-btn" type="button">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="4" y1="6" x2="20" y2="6" />
+                  <line x1="7" y1="12" x2="17" y2="12" />
+                  <line x1="10" y1="18" x2="14" y2="18" />
+                </svg>
+                <span>All campaigns</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="search-input-box">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input type="text" id="leadsSearchInput" placeholder="Search name, company, title..."
+                aria-label="Search leads" />
+              <kbd class="kbd-slash">/</kbd>
+            </div>
+          </div>
+
+          <section class="card leads-empty-card">
+            <div class="empty-state leads-empty-state">
+              <div class="lead-stack-illustration" aria-hidden="true">
+                <div class="l-stack-card l-stack-back-2"></div>
+                <div class="l-stack-card l-stack-back-1"></div>
+                <div class="l-stack-card l-stack-front">
+                  <div class="l-stack-avatar">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                      <circle cx="12" cy="7" r="4" />
+                    </svg>
+                  </div>
+                  <div class="c-stack-lines">
+                    <span class="c-stack-bar dark w-70"></span>
+                    <span class="c-stack-bar light w-45"></span>
+                  </div>
+                  <span class="l-stack-badge"></span>
+                </div>
+              </div>
+
+              <div class="empty-title">No leads yet</div>
+              <p class="empty-desc">
+                Leads arrive when a campaign imports its audience. Start a campaign and they show up here.
+              </p>
+              <button class="btn-primary empty-cta" id="goToCampaignsBtn" type="button">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                  <path
+                    d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                </svg>
+                <span>Go to campaigns</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <!-- Inbox View -->
+        <div class="page-view page-view-full" id="view-inbox">
+          <div class="inbox-split">
+            <div class="inbox-list-pane">
+              <div class="inbox-list-header">
+                <h1 class="inbox-title">Inbox</h1>
+                <div class="inbox-search-box">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  </svg>
+                  <input type="text" placeholder="Search conversations" aria-label="Search conversations" />
+                </div>
+
+                <div class="inbox-tabs" role="tablist" aria-label="Conversation filters">
+                  <button class="inbox-tab active" type="button">
+                    <span>All</span>
+                    <span class="inbox-tab-count">0</span>
+                  </button>
+                  <button class="inbox-tab" type="button">
+                    <span>Needs reply</span>
+                    <span class="inbox-tab-count">0</span>
+                  </button>
+                  <button class="inbox-tab inbox-tab-more" type="button">
+                    <span>More</span>
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="inbox-list-empty">
+                <div class="inbox-empty-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </div>
+                <div class="inbox-empty-title">No conversations yet</div>
+                <p class="inbox-empty-desc">
+                  Replies land here once your first campaign sends. Connect LinkedIn and launch a campaign to start.
+                </p>
+                <button class="btn-primary-sm inbox-cta" id="inboxGoToCampaignsBtn" type="button">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                    <path
+                      d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                  </svg>
+                  <span>Go to campaigns</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="inbox-thread-pane">
+              <div class="inbox-thread-empty">
+                <div class="lead-stack-illustration" aria-hidden="true">
+                  <div class="l-stack-card l-stack-back-2"></div>
+                  <div class="l-stack-card l-stack-back-1"></div>
+                  <div class="l-stack-card l-stack-front">
+                    <div class="inbox-thread-avatar"></div>
+                    <div class="c-stack-lines">
+                      <span class="c-stack-bar dark w-70"></span>
+                      <span class="c-stack-bar light w-45"></span>
+                    </div>
+                    <span class="inbox-unread-dot"></span>
+                  </div>
+                </div>
+
+                <div class="empty-title">Your conversations will open here</div>
+                <p class="empty-desc">
+                  When a lead replies on LinkedIn, the thread appears here so you can answer without leaving Ampliflow.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Templates View -->
+        <div class="page-view" id="view-templates">
+          <header class="page-header">
+            <div>
+              <h1 class="page-title">Templates</h1>
+              <p class="page-subtitle">Proven sequences from Ampliflow and the community. Use one in a click, or publish
+                your own.</p>
+            </div>
+            <button class="btn-primary" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="17 8 12 3 7 8" />
+                <line x1="12" y1="3" x2="12" y2="15" />
+              </svg>
+              <span>Publish a template</span>
+            </button>
+          </header>
+
+          <div class="templates-toolbar">
+            <div class="templates-toolbar-left">
+              <div class="tpl-segmented" role="tablist" aria-label="Template source">
+                <button class="tpl-seg-btn tpl-source-btn active" type="button" data-source="all">All</button>
+                <button class="tpl-seg-btn tpl-source-btn" type="button" data-source="ampliflow">Ampliflow</button>
+                <button class="tpl-seg-btn tpl-source-btn" type="button" data-source="community">Community</button>
+                <button class="tpl-seg-btn tpl-source-btn" type="button" data-source="yours">Yours</button>
+              </div>
+
+              <div class="search-input-box templates-search">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="text" id="templatesSearchInput" placeholder="Search templates"
+                  aria-label="Search templates" />
+              </div>
+            </div>
+
+            <div class="tpl-segmented" role="tablist" aria-label="Sort templates">
+              <button class="tpl-seg-btn tpl-sort-btn active" type="button">Most used</button>
+              <button class="tpl-seg-btn tpl-sort-btn" type="button">Newest</button>
+            </div>
+          </div>
+
+          <div class="goal-pills-row" role="tablist" aria-label="Template goals">
+            <button class="goal-pill active" type="button" data-goal="All">Every goal</button>
+            <button class="goal-pill" type="button" data-goal="Sales">Sales</button>
+            <button class="goal-pill" type="button" data-goal="Recruiting">Recruiting</button>
+            <button class="goal-pill" type="button" data-goal="Marketing">Marketing</button>
+            <button class="goal-pill" type="button" data-goal="Partnerships">Partnerships</button>
+            <button class="goal-pill" type="button" data-goal="Customers">Customers</button>
+            <button class="goal-pill" type="button" data-goal="Events">Events</button>
+            <button class="goal-pill" type="button" data-goal="Fundraising">Fundraising</button>
+            <button class="goal-pill" type="button" data-goal="Job search">Job search</button>
+            <button class="goal-pill" type="button" data-goal="Network">Network</button>
+          </div>
+
+          <section class="templates-section" id="ampliflowTemplatesSection">
+            <div class="templates-section-header">
+              <h2 class="templates-section-title">By Ampliflow</h2>
+              <span class="templates-section-sub">Written by our team, one goal each</span>
+            </div>
+            <div class="templates-grid" id="ampliflowTemplatesGrid"></div>
+          </section>
+
+          <section class="templates-section" id="communityTemplatesSection">
+            <div class="templates-section-header">
+              <h2 class="templates-section-title">From the community</h2>
+              <span class="templates-section-sub">Published by people on Ampliflow</span>
+            </div>
+            <div class="card community-empty-card">
+              <div class="empty-title">No community templates yet</div>
+              <p class="empty-desc">
+                Be the first: publish a campaign that works for you, and anyone on Ampliflow can use it.
+              </p>
+              <button class="btn-primary empty-cta" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="17 8 12 3 7 8" />
+                  <line x1="12" y1="3" x2="12" y2="15" />
+                </svg>
+                <span>Publish a template</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <!-- Settings View -->
+        <div class="page-view" id="view-settings">
+          <header class="settings-page-header">
+            <h1 class="page-title">Settings</h1>
+            <p class="page-subtitle">Manage your profile, outreach safety, billing, and team.</p>
+          </header>
+
+          <div class="settings-layout">
+            <!-- Left Settings Sub-nav -->
+            <aside class="settings-subnav" aria-label="Settings sections">
+              <div class="settings-nav-group">
+                <div class="settings-nav-label">PERSONAL</div>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <span>Account</span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                  <span>Appearance</span>
+                </a>
+              </div>
+
+              <div class="settings-nav-group">
+                <div class="settings-nav-label">OUTREACH</div>
+                <a href="#" class="settings-nav-item active">
+                  <span class="settings-li-mini">in</span>
+                  <span>LinkedIn</span>
+                  <span class="settings-nav-dot" id="settingsSubnavDot"></span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+                  <span>Limits</span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                  <span>Safety</span>
+                </a>
+              </div>
+
+              <div class="settings-nav-group">
+                <div class="settings-nav-label">WORKSPACE</div>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg>
+                  <span>AI assistants</span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                  <span>Integrations</span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                  <span>Billing</span>
+                  <span class="settings-nav-meta">Trial</span>
+                </a>
+                <a href="#" class="settings-nav-item">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>Managers</span>
+                </a>
+              </div>
+
+              <div class="settings-nav-divider"></div>
+
+              <a href="#" class="settings-nav-item settings-nav-danger">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>Danger zone</span>
+              </a>
+            </aside>
+
+            <!-- Right Settings Content -->
+            <div class="settings-content">
+              <div class="settings-section-intro">
+                <h2 class="settings-section-title">LinkedIn</h2>
+                <p class="settings-section-desc">The LinkedIn account Ampliflow uses to run your outreach.</p>
+              </div>
+
+              <!-- LinkedIn account row -->
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <h3 class="settings-row-title">LinkedIn account</h3>
+                  <span class="settings-status-pill" id="settingsStatusPill">
+                    <span class="settings-status-dot" id="settingsStatusDot"></span>
+                    <span id="settingsStatusText">Not connected</span>
+                  </span>
+                  <p class="settings-row-desc">
+                    Outreach runs from your own LinkedIn account, so nothing sends until you connect it.
+                  </p>
+                </div>
+
+                <div class="card settings-panel-card">
+                  <div class="settings-dashed-box">
+                    <div class="settings-account-left">
+                      <div class="settings-li-box" aria-hidden="true">in</div>
+                      <div>
+                        <div class="settings-account-title" id="settingsAccountTitle">No account connected</div>
+                        <div class="settings-account-sub" id="settingsAccountSub">Connect your LinkedIn account to start sending.</div>
+                      </div>
+                    </div>
+                    <button class="btn-primary-sm" id="settingsConnectBtn" type="button">Connect</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sign-in and security row -->
+              <div class="settings-row settings-row-last">
+                <div class="settings-row-info">
+                  <h3 class="settings-row-title">Sign-in and security</h3>
+                  <p class="settings-row-desc">
+                    How the connection works, and what to do if LinkedIn asks for a code.
+                  </p>
+                </div>
+
+                <div class="card settings-security-card">
+                  <div class="settings-security-item">
+                    <div class="settings-sec-icon sec-green">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    </div>
+                    <div>
+                      <div class="settings-sec-title">Your password stays with LinkedIn</div>
+                      <div class="settings-sec-desc">You sign in on Unipile's secure page, and Ampliflow never sees your password.</div>
+                    </div>
+                  </div>
+
+                  <div class="settings-security-item">
+                    <div class="settings-sec-icon sec-gray">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                    </div>
+                    <div>
+                      <div class="settings-sec-title">If a confirmation never arrives</div>
+                      <div class="settings-sec-desc">When LinkedIn asks you to confirm on your mobile app and nothing arrives, tap "Try another way" and use the email or SMS code instead.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- MCP Connection Modal -->
+  <div class="modal-backdrop" id="mcpModalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="mcpModalTitle">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="mcpModalTitle">Connect Ampliflow MCP</h3>
+          <p class="modal-desc">Add this server block to your Claude Desktop, ChatGPT, or Codex MCP config.</p>
+        </div>
+        <button class="modal-close-btn" id="closeMcpModalBtn" type="button" aria-label="Close modal">&times;</button>
+      </div>
+
+      <pre class="mcp-code-block" id="mcpConfigCode"><code>{
+  "mcpServers": {
+    "ampliflow": {
+      "command": "npx",
+      "args": ["-y", "@ampliflow/mcp-server"],
+      "env": {
+        "AMPLIFLOW_API_KEY": "af_live_9f83c2a1e4d0..."
+      }
+    }
+  }
+}</code></pre>
+
+      <div class="modal-footer">
+        <span class="modal-hint">Works with Claude Desktop, Cursor, ChatGPT &amp; Codex</span>
+        <div class="modal-actions">
+          <button class="btn-outline" id="cancelMcpModalBtn" type="button">Close</button>
+          <button class="btn-primary" id="copyMcpConfigBtn" type="button">Copy MCP Config</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen New Campaign Modal Overlay -->
+  <div class="nc-overlay" id="newCampaignOverlay" role="dialog" aria-modal="true" aria-labelledby="ncOverlayTitle"
+    hidden>
+    <!-- Sticky Top Header Bar (60px) -->
+    <header class="nc-topbar">
+      <div class="nc-topbar-left">
+        <span class="nc-topbar-title" id="ncOverlayTitle">New campaign</span>
+        <span class="nc-draft-pill" id="ncDraftPill">Connect LinkedIn anytime before launching</span>
+      </div>
+
+      <nav class="nc-stepper" aria-label="Campaign steps">
+        <div class="nc-step is-active" data-step="1">
+          <span class="nc-step-num">1</span>
+          <span>Describe</span>
+        </div>
+        <span class="nc-step-arrow" aria-hidden="true">&rarr;</span>
+        <div class="nc-step" data-step="2">
+          <span class="nc-step-num">2</span>
+          <span>Review</span>
+        </div>
+        <span class="nc-step-arrow" aria-hidden="true">&rarr;</span>
+        <div class="nc-step" data-step="3">
+          <span class="nc-step-num">3</span>
+          <span>Launch</span>
+        </div>
+      </nav>
+
+      <button class="nc-close-btn" id="closeNewCampaignBtn" type="button" aria-label="Close New campaign">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </header>
+
+    <!-- Overlay Body -->
+    <div class="nc-body">
+      <!-- Step 1: Describe -->
+      <div class="nc-stage" id="ncStageDescribe">
+        <div class="nc-hero">
+          <h2 class="nc-hero-title">How do you want to start?</h2>
+          <p class="nc-hero-subtitle">Describe it and get a full draft, or set it up yourself.</p>
+        </div>
+
+        <!-- Unified AI Campaign Builder Card -->
+        <section class="card nc-ai-card" aria-labelledby="ncAiHeading">
+          <div class="nc-ai-header">
+            <span class="nc-spark-badge" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z" />
+              </svg>
+            </span>
+            <div>
+              <h2 class="nc-ai-title" id="ncAiHeading">Describe your campaign</h2>
+              <p class="nc-ai-subtitle">Tell AI who you want to reach and what you offer, or pick a starter prompt
+                below.</p>
+            </div>
+          </div>
+
+          <textarea class="nc-textarea" id="ncPromptTextarea" rows="3"
+            placeholder="e.g., Reach SaaS founders in Bengaluru with 10–50 employees and invite them to a 15-min demo..."
+            aria-label="Campaign description"></textarea>
+
+          <div class="nc-starter-chips" role="group" aria-label="Starter prompts">
+            <button class="nc-chip nc-chip-profile" type="button"
+              data-prompt="I want to grow my network by reaching founders and CEOs in my field, sharing a quick note on what we're building and starting a genuine conversation.">
+              &#10022; From your profile: Reach founders &amp; CEOs in my field to grow my network
+            </button>
+            <button class="nc-chip" type="button"
+              data-prompt="Reach B2B SaaS founders and heads of growth at 10-50 person startups, reference their recent hiring or product launch, and invite them to a 15-min demo.">
+              Book demos with B2B SaaS founders
+            </button>
+            <button class="nc-chip" type="button"
+              data-prompt="Connect with people who attended or engaged with recent industry events, ask what their biggest takeaway was, and continue the conversation.">
+              Follow up with recent event connections
+            </button>
+          </div>
+
+          <div class="nc-ai-footer">
+            <div class="nc-website-box">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <input type="text" id="ncWebsiteInput" placeholder="Your website (optional, so AI knows what you sell)"
+                aria-label="Your website" />
+            </div>
+
+            <button class="btn-primary nc-draft-btn" id="ncDraftBtn" type="button" disabled>
+              <span>&#10022; Draft campaign</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Divider -->
+        <div class="nc-divider">
+          <span>or set it up yourself</span>
+        </div>
+
+        <!-- 2-Column Options (Above the Fold) -->
+        <section class="nc-options-grid" aria-label="Manual campaign options">
+          <button class="nc-option-card" id="ncStartBlankBtn" type="button">
+            <div class="nc-option-preview nc-preview-blank">
+              <div class="nc-flow-vertical">
+                <span class="nc-node-black">Lead joins</span>
+                <span class="nc-flow-dash"></span>
+                <span class="nc-node-dashed">+ Add a step</span>
+              </div>
+            </div>
+            <div class="nc-option-body">
+              <div class="nc-option-title-row">
+                <span class="nc-option-title">Start from blank</span>
+                <span class="nc-arrow">&rarr;</span>
+              </div>
+              <p class="nc-option-desc">Choose who to reach, then design every step yourself in the visual builder.</p>
+              <div class="nc-option-tags">
+                <span class="nc-tag">Full control</span>
+                <span class="nc-tag">Any steps, any order</span>
+              </div>
+            </div>
+          </button>
+
+          <button class="nc-option-card nc-option-recommended" id="ncProvenSeqBtn" type="button">
+            <div class="nc-option-preview nc-preview-seq">
+              <div class="nc-flow-horizontal">
+                <span class="nc-seq-node">Visit profile</span>
+                <span class="nc-seq-line"></span>
+                <span class="nc-seq-node nc-seq-node-accent">Connect</span>
+                <span class="nc-seq-line"></span>
+                <span class="nc-seq-node nc-seq-node-green">Message</span>
+              </div>
+            </div>
+            <div class="nc-option-body">
+              <div class="nc-option-title-row">
+                <span class="nc-option-title-group">
+                  <span class="nc-option-title">Use a proven sequence</span>
+                  <span class="nc-recommended-badge">Recommended</span>
+                </span>
+                <span class="nc-arrow">&rarr;</span>
+              </div>
+              <p class="nc-option-desc">Pick a ready-made sequence, add your leads and fill in a few short lines.</p>
+              <div class="nc-option-tags">
+                <span class="nc-tag">About 2 minutes</span>
+                <span class="nc-tag">Fastest to launch</span>
+              </div>
+            </div>
+          </button>
+        </section>
+      </div>
+
+      <!-- Step 2: Review Preview State -->
+      <div class="nc-stage" id="ncStageReview" hidden>
+        <section class="card nc-review-card">
+          <div class="nc-review-header">
+            <div>
+              <span class="nc-review-badge" id="ncReviewBadge">AI Draft Ready</span>
+              <h2 class="nc-review-title" id="ncReviewTitle">Sequence Preview</h2>
+              <p class="nc-review-desc" id="ncReviewDesc"></p>
+            </div>
+            <button class="btn-outline" id="ncBackToDescribeBtn" type="button">&larr; Back to Describe</button>
+          </div>
+
+          <div class="nc-review-steps">
+            <div class="nc-review-step">
+              <span class="nc-review-day">Day 1</span>
+              <div>
+                <strong>Visit profile &amp; send connection invite</strong>
+                <p>"Hi {{first_name}}, saw what you're building at {{company}} — would love to connect."</p>
+              </div>
+            </div>
+            <div class="nc-review-step">
+              <span class="nc-review-day">Day 3</span>
+              <div>
+                <strong>Follow-up message (if accepted)</strong>
+                <p>"Thanks for connecting, {{first_name}}! Curious how you're currently handling outbound on LinkedIn?"
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="nc-review-footer">
+            <span class="nc-review-note">Safe warm-up pacing enabled (max 119 actions/day).</span>
+            <button class="btn-primary" id="ncProceedLaunchBtn" type="button">Continue to Launch &rarr;</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
